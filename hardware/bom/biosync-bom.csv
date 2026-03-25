@@ -1,0 +1,21 @@
+Component,Quantity,Unit Price (USD),Total (USD),Source,AliExpress Link,Notes
+ESP32-S3 development board,2,5.00,10.00,AliExpress,,Main suit brain + supervisor node
+MyoWare 2.0 EMG sensor,2,15.00,30.00,AliExpress,,Muscle fatigue detection
+AD8232 ECG sensor module,1,8.00,8.00,AliExpress,,Heart rhythm monitoring
+Grove GSR sensor,1,6.00,6.00,AliExpress,,Galvanic skin response
+MLX90614 IR temperature sensor,1,12.00,12.00,AliExpress,,Non-contact core temp
+MPU6050 IMU,1,5.00,5.00,AliExpress,,Accelerometer + gyroscope
+OLED display 0.96inch I2C,1,5.00,5.00,AliExpress,,Status display on suit
+LiPo battery 3.7V 2000mAh,1,8.00,8.00,AliExpress,,Main power source
+TP4056 charging module,1,2.00,2.00,AliExpress,,LiPo charging + protection
+MG996R servo motor,2,6.00,12.00,AliExpress,,Brace actuation
+Bowden cable kit,1,5.00,5.00,AliExpress,,Cable-driven brace mechanism
+Vibration motor 3V,3,2.00,6.00,AliExpress,,Haptic feedback
+NeoPixel LED strip 30LED/m 0.5m,1,8.00,8.00,AliExpress,,Status indicator
+Dry electrode pads (pack of 50),1,6.00,6.00,AliExpress,,EMG + ECG contact
+Custom PCB fabrication (5 units),1,15.00,15.00,JLCPCB,,Main circuit board
+3D printed PETG parts,1,20.00,20.00,Local print shop,,"Brace frame, enclosures, mounts"
+Elastic fabric + velcro straps,1,10.00,10.00,Local market,,Suit wearable base
+Misc wires + connectors + headers,1,10.00,10.00,AliExpress,,Jumpers, JST, dupont
+Resistors + capacitors + components,1,7.00,7.00,AliExpress,,Passive components for PCB
+TOTAL,,,185.00,,,
